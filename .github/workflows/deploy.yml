@@ -1,5 +1,5 @@
 
-name: Deploy Frontend
+name: Deploy Backend
 
 on:
   workflow_run:
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: serys-frontend-production
+  group: serys-backend-production
   cancel-in-progress: false
 
 jobs:
