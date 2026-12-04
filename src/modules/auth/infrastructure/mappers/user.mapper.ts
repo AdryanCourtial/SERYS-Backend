@@ -14,4 +14,13 @@ export class UserMapper {
             data.phone_number ? PhoneNumber.create(data.phone_number) : undefined
         );
     }
+
+    // static toPersistence(user: User): PrismaUser {
+    //     return {
+    //         username: user.username,
+    //         email: user.email,
+    //         phone_number: user.phoneNumber,
+    //         discord_id: user.discordId,
+    //     }
+    // }
 }
